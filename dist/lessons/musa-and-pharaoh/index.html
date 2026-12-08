@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prophet Musa and Pharaoh — Video and References | Asad Zaman</title>
+  <meta name="description" content="Musa and Pharaoh: a full-length video with the Quran passages, the hadith, the Book of Exodus compared, and the historical record." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%230a0a0a'/><text x='50' y='68' font-family='Arial Black,sans-serif' font-size='46' font-weight='900' text-anchor='middle' fill='%2310b981'>AZ</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Anton&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0a0a0a; --ink-2: #121212; --cream: #f2ead9;
+      --cream-dim: rgba(242, 234, 217, 0.66); --line: rgba(242, 234, 217, 0.14);
+      --emerald: #10b981; --gold: #f5b942;
+      --font-display: 'Anton', sans-serif; --font-body: 'Inter', sans-serif;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { background: var(--ink); scroll-behavior: smooth; }
+    body { background: var(--ink); color: var(--cream); font-family: var(--font-body); -webkit-font-smoothing: antialiased; line-height: 1.6; }
+    a { color: var(--emerald); text-underline-offset: 3px; }
+    a:hover { color: var(--cream); }
+    a:focus-visible { outline: 2px solid var(--emerald); outline-offset: 3px; border-radius: 4px; }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 1.4rem 2.5rem; }
+    .nav__logo { font-family: var(--font-display); font-size: 1.5rem; letter-spacing: 0.05em; text-decoration: none; color: var(--cream); }
+    .nav__back { text-decoration: none; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cream-dim); }
+    main { max-width: 52rem; margin: 0 auto; padding: 2.5rem 1.5rem 5rem; }
+    .kicker { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--emerald); }
+    h1 { font-family: var(--font-display); font-weight: 400; font-size: clamp(2.4rem, 7vw, 4.4rem); line-height: 1.02; text-transform: uppercase; margin: 0.8rem 0 1.2rem; text-wrap: balance; }
+    .intro { color: var(--cream-dim); font-size: 1.05rem; max-width: 40rem; }
+    .toc { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 2rem 0 0; list-style: none; }
+    .toc a { display: inline-block; text-decoration: none; color: var(--cream); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.55rem 0.95rem; border: 1px solid rgba(242, 234, 217, 0.35); border-radius: 999px; }
+    .toc a:hover { background: var(--cream); color: var(--ink); }
+    .video { margin-top: 2.5rem; }
+    .video__frame { position: relative; aspect-ratio: 16 / 9; background: var(--ink-2); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+    .video__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .video__cap { margin-top: 0.8rem; font-size: 0.88rem; color: var(--cream-dim); }
+    section { margin-top: 4rem; scroll-margin-top: 1.5rem; }
+    h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(1.7rem, 4.5vw, 2.4rem); line-height: 1.1; text-transform: uppercase; letter-spacing: 0.01em; padding-bottom: 0.8rem; border-bottom: 1px solid var(--line); }
+    h3 { font-size: 1.05rem; font-weight: 600; margin: 2.2rem 0 0.6rem; }
+    p { margin-top: 1rem; }
+    .dim { color: var(--cream-dim); }
+    .table-wrap { overflow-x: auto; margin-top: 1.2rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+    th, td { text-align: left; vertical-align: top; padding: 0.85rem 0.9rem 0.85rem 0; border-bottom: 1px solid var(--line); }
+    th[scope="row"] { font-weight: 600; white-space: nowrap; width: 1%; padding-right: 1.4rem; }
+    thead th { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cream-dim); font-weight: 600; }
+    td { color: var(--cream-dim); }
+    .verse { margin-top: 1.6rem; padding: 1.4rem 1.5rem; background: var(--ink-2); border: 1px solid var(--line); border-radius: 12px; }
+    .verse__ar { font-family: 'Amiri', 'Traditional Arabic', serif; font-size: 1.65rem; line-height: 2.15; margin: 0; }
+    .ayah-no { font-size: 0.95rem; color: var(--emerald); }
+    .verse__en { margin-top: 1rem; color: var(--cream); }
+    .verse figcaption { margin-top: 0.9rem; font-size: 0.8rem; color: var(--cream-dim); }
+    .card { margin-top: 1.4rem; padding: 1.3rem 1.5rem; border: 1px solid var(--line); border-radius: 12px; }
+    .card h3 { margin: 0; }
+    .card p { color: var(--cream-dim); }
+    .card .src { font-size: 0.85rem; }
+    .tag { display: inline-block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.2rem 0.55rem; border-radius: 999px; border: 1px solid currentColor; margin-left: 0.5rem; vertical-align: middle; }
+    .tag--ok { color: var(--emerald); }
+    .tag--warn { color: var(--gold); }
+    .note { margin-top: 1.4rem; padding: 1rem 1.2rem; border-left: 3px solid var(--gold); background: var(--ink-2); color: var(--cream-dim); font-size: 0.95rem; }
+    ul.plain { margin: 1rem 0 0 1.2rem; color: var(--cream-dim); }
+    ul.plain li { margin-top: 0.5rem; }
+    .footer { border-top: 1px solid var(--line); padding: 2rem 2.5rem; font-size: 0.85rem; color: var(--cream-dim); }
+    @media (max-width: 640px) {
+      .nav, .footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+      th[scope="row"] { white-space: normal; }
+      .verse__ar { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <a class="nav__logo" href="/" aria-label="Asad Zaman home">AZ</a>
+    <a class="nav__back" href="/lessons/">← All lessons</a>
+  </nav>
+
+  <main>
+    <p class="kicker">Lesson · Video and references</p>
+    <h1>Prophet Musa and Pharaoh</h1>
+    <p class="intro">Pharaoh killed the sons of the Children of Israel, and then raised in his own house the child who would bring him down. Musa (Moses), peace be upon him, is the prophet the Quran mentions most often, by name about 136 times. This page gathers a full-length video with the Quran passages, the hadith, the Book of Exodus set beside the Quran, and what history can and cannot confirm.</p>
+
+    <ul class="toc">
+      <li><a href="#video">Video</a></li>
+      <li><a href="#quran">Quran</a></li>
+      <li><a href="#hadith">Hadith</a></li>
+      <li><a href="#bible">Bible and Torah</a></li>
+      <li><a href="#history">History</a></li>
+    </ul>
+
+    <section class="video" id="video" style="margin-top:2.5rem">
+      <div class="video__frame">
+        <iframe src="https://www.youtube-nocookie.com/embed/fgJGDreXEA8" title="MUSA (Moses) – The Movie (2026): The Boy Pharaoh Raised to Be His Doom" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <p class="video__cap">"MUSA (Moses) – The Movie (2026) | The Boy Pharaoh Raised to Be His Doom | Full Islamic Movie in 4K" by The Hijazi · 1 hour 52 minutes · <a href="https://www.youtube.com/watch?v=fgJGDreXEA8" target="_blank" rel="noopener">Watch on YouTube</a>. The video is the work of its channel; use the references below to check any detail against the sources.</p>
+    </section>
+
+    <section id="quran">
+      <h2>In the Quran</h2>
+      <p>The story of Musa and Pharaoh is told in more places than any other in the Quran. These are the main passages.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Passage</th><th>What it covers</th></tr></thead>
+        <tbody>
+          <tr><th scope="row"><a href="https://quran.com/28/3-43" target="_blank" rel="noopener">Al-Qasas 28:3-43</a></th><td>The fullest telling: Pharaoh's tyranny, the birth, the river, Pharaoh's house, the killing of the Egyptian, Madyan, the fire, the return and the drowning.</td></tr>
+          <tr><th scope="row"><a href="https://quran.com/20/9-98" target="_blank" rel="noopener">Ta-Ha 20:9-98</a></th><td>The call at Tuwa, the staff and the hand, the mother and the river, the contest with the magicians, the crossing, the golden calf.</td></tr>
+          <tr><th scope="row"><a href="https://quran.com/26/10-68" target="_blank" rel="noopener">Ash-Shu'ara 26:10-68</a></th><td>The argument with Pharaoh, the magicians, the night escape and the parting of the sea.</td></tr>
+          <tr><th scope="row"><a href="https://quran.com/7/103-137" target="_blank" rel="noopener">Al-A'raf 7:103-137</a></th><td>The signs, the magicians' faith, the plagues, and the Children of Israel inheriting the land.</td></tr>
+          <tr><th scope="row"><a href="https://quran.com/10/75-92" target="_blank" rel="noopener">Yunus 10:75-92</a></th><td>Musa and Harun before Pharaoh; Pharaoh's last words as he drowned.</td></tr>
+          <tr><th scope="row"><a href="https://quran.com/40/23-46" target="_blank" rel="noopener">Ghafir 40:23-46</a></th><td>The believing man from Pharaoh's own family who spoke up for Musa.</td></tr>
+          <tr><th scope="row"><a href="https://quran.com/43/46-56" target="_blank" rel="noopener">Az-Zukhruf 43:46-56</a></th><td>Pharaoh boasts of his kingdom and its rivers and mocks Musa.</td></tr>
+          <tr><th scope="row"><a href="https://quran.com/44/17-31" target="_blank" rel="noopener">Ad-Dukhan 44:17-31</a></th><td>The escape by night; the gardens and springs they left behind.</td></tr>
+          <tr><th scope="row"><a href="https://quran.com/79/15-26" target="_blank" rel="noopener">An-Nazi'at 79:15-26</a></th><td>A short telling that ends with Pharaoh's claim to be the highest lord.</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>Key verses</h3>
+      <figure class="verse">
+        <p class="verse__ar" lang="ar" dir="rtl">إِنَّ فِرْعَوْنَ عَلَا فِى ٱلْأَرْضِ وَجَعَلَ أَهْلَهَا شِيَعًۭا يَسْتَضْعِفُ طَآئِفَةًۭ مِّنْهُمْ يُذَبِّحُ أَبْنَآءَهُمْ وَيَسْتَحْىِۦ نِسَآءَهُمْ ۚ إِنَّهُۥ كَانَ مِنَ ٱلْمُفْسِدِينَ <span class="ayah-no">(4)</span></p>
+        <blockquote class="verse__en">Lo! Pharaoh exalted himself in the earth and made its people castes. A tribe among them he oppressed, killing their sons and sparing their women. Lo! he was of those who work corruption.</blockquote>
+        <figcaption><a href="https://quran.com/28/4" target="_blank" rel="noopener">Al-Qasas 28:4</a> · Pickthall translation</figcaption>
+      </figure>
+      <figure class="verse">
+        <p class="verse__ar" lang="ar" dir="rtl">وَأَوْحَيْنَآ إِلَىٰٓ أُمِّ مُوسَىٰٓ أَنْ أَرْضِعِيهِ ۖ فَإِذَا خِفْتِ عَلَيْهِ فَأَلْقِيهِ فِى ٱلْيَمِّ وَلَا تَخَافِى وَلَا تَحْزَنِىٓ ۖ إِنَّا رَآدُّوهُ إِلَيْكِ وَجَاعِلُوهُ مِنَ ٱلْمُرْسَلِينَ <span class="ayah-no">(7)</span> فَٱلْتَقَطَهُۥٓ ءَالُ فِرْعَوْنَ لِيَكُونَ لَهُمْ عَدُوًّۭا وَحَزَنًا ۗ إِنَّ فِرْعَوْنَ وَهَٰمَٰنَ وَجُنُودَهُمَا كَانُوا۟ خَٰطِـِٔينَ <span class="ayah-no">(8)</span> وَقَالَتِ ٱمْرَأَتُ فِرْعَوْنَ قُرَّتُ عَيْنٍۢ لِّى وَلَكَ ۖ لَا تَقْتُلُوهُ عَسَىٰٓ أَن يَنفَعَنَآ أَوْ نَتَّخِذَهُۥ وَلَدًۭا وَهُمْ لَا يَشْعُرُونَ <span class="ayah-no">(9)</span></p>
+        <blockquote class="verse__en">And We inspired the mother of Moses, saying: Suckle him and, when thou fearest for him, then cast him into the river and fear not nor grieve. Lo! We shall bring him back unto thee and shall make him (one) of Our messengers. And the family of Pharaoh took him up, that he might become for them an enemy and a sorrow, Lo! Pharaoh and Haman and their hosts were ever sinning. And the wife of Pharaoh said: (He will be) a consolation for me and for thee. Kill him not. Peradventure he may be of use to us, or we may choose him for a son. And they perceived not.</blockquote>
+        <figcaption><a href="https://quran.com/28/7-9" target="_blank" rel="noopener">Al-Qasas 28:7-9</a> · Pickthall translation</figcaption>
+        <p class="dim" style="font-size:0.92rem;margin-top:0.8rem">The Quran says Pharaoh's wife asked to keep the child. The Book of Exodus says it was Pharaoh's daughter.</p>
+      </figure>
+      <figure class="verse">
+        <p class="verse__ar" lang="ar" dir="rtl">ٱذْهَبَآ إِلَىٰ فِرْعَوْنَ إِنَّهُۥ طَغَىٰ <span class="ayah-no">(43)</span> فَقُولَا لَهُۥ قَوْلًۭا لَّيِّنًۭا لَّعَلَّهُۥ يَتَذَكَّرُ أَوْ يَخْشَىٰ <span class="ayah-no">(44)</span></p>
+        <blockquote class="verse__en">Go, both of you, unto Pharaoh. Lo! he hath transgressed (the bounds). And speak unto him a gentle word, that peradventure he may heed or fear.</blockquote>
+        <figcaption><a href="https://quran.com/20/43-44" target="_blank" rel="noopener">Ta-Ha 20:43-44</a> · Pickthall translation</figcaption>
+      </figure>
+      <figure class="verse">
+        <p class="verse__ar" lang="ar" dir="rtl">فَقَالَ أَنَا۠ رَبُّكُمُ ٱلْأَعْلَىٰ <span class="ayah-no">(24)</span></p>
+        <blockquote class="verse__en">And proclaimed: &quot;I (Pharaoh) am your Lord the Highest.&quot;</blockquote>
+        <figcaption><a href="https://quran.com/79/24" target="_blank" rel="noopener">An-Nazi'at 79:24</a> · Pickthall translation</figcaption>
+      </figure>
+      <figure class="verse">
+        <p class="verse__ar" lang="ar" dir="rtl">فَأَرْسَلْنَا عَلَيْهِمُ ٱلطُّوفَانَ وَٱلْجَرَادَ وَٱلْقُمَّلَ وَٱلضَّفَادِعَ وَٱلدَّمَ ءَايَٰتٍۢ مُّفَصَّلَٰتٍۢ فَٱسْتَكْبَرُوا۟ وَكَانُوا۟ قَوْمًۭا مُّجْرِمِينَ <span class="ayah-no">(133)</span></p>
+        <blockquote class="verse__en">So We sent against them the flood and the locusts and the vermin and the frogs and the blood - a succession of clear signs. But they were arrogant and became a guilty folk.</blockquote>
+        <figcaption><a href="https://quran.com/7/133" target="_blank" rel="noopener">Al-A'raf 7:133</a> · Pickthall translation</figcaption>
+        <p class="dim" style="font-size:0.92rem;margin-top:0.8rem">Five of the signs. Al-Isra 17:101 says Musa was given nine in all.</p>
+      </figure>
+      <figure class="verse">
+        <p class="verse__ar" lang="ar" dir="rtl">فَأَوْحَيْنَآ إِلَىٰ مُوسَىٰٓ أَنِ ٱضْرِب بِّعَصَاكَ ٱلْبَحْرَ ۖ فَٱنفَلَقَ فَكَانَ كُلُّ فِرْقٍۢ كَٱلطَّوْدِ ٱلْعَظِيمِ <span class="ayah-no">(63)</span></p>
+        <blockquote class="verse__en">Then We inspired Moses, saying: Smite the sea with thy staff. And it parted, and each part was as a mountain vast.</blockquote>
+        <figcaption><a href="https://quran.com/26/63" target="_blank" rel="noopener">Ash-Shu'ara 26:63</a> · Pickthall translation</figcaption>
+      </figure>
+      <figure class="verse">
+        <p class="verse__ar" lang="ar" dir="rtl">۞ وَجَٰوَزْنَا بِبَنِىٓ إِسْرَٰٓءِيلَ ٱلْبَحْرَ فَأَتْبَعَهُمْ فِرْعَوْنُ وَجُنُودُهُۥ بَغْيًۭا وَعَدْوًا ۖ حَتَّىٰٓ إِذَآ أَدْرَكَهُ ٱلْغَرَقُ قَالَ ءَامَنتُ أَنَّهُۥ لَآ إِلَٰهَ إِلَّا ٱلَّذِىٓ ءَامَنَتْ بِهِۦ بَنُوٓا۟ إِسْرَٰٓءِيلَ وَأَنَا۠ مِنَ ٱلْمُسْلِمِينَ <span class="ayah-no">(90)</span> ءَآلْـَٰٔنَ وَقَدْ عَصَيْتَ قَبْلُ وَكُنتَ مِنَ ٱلْمُفْسِدِينَ <span class="ayah-no">(91)</span> فَٱلْيَوْمَ نُنَجِّيكَ بِبَدَنِكَ لِتَكُونَ لِمَنْ خَلْفَكَ ءَايَةًۭ ۚ وَإِنَّ كَثِيرًۭا مِّنَ ٱلنَّاسِ عَنْ ءَايَٰتِنَا لَغَٰفِلُونَ <span class="ayah-no">(92)</span></p>
+        <blockquote class="verse__en">And We brought the Children of Israel across the sea, and Pharaoh with his hosts pursued them in rebellion and transgression, till, when the (fate of) drowning overtook him, he exclaimed: I believe that there is no Allah save Him in Whom the Children of Israel believe, and I am of those who surrender (unto Him). What! Now! When hitherto thou hast rebelled and been of the wrong-doers? But this day We save thee in thy body that thou mayst be a portent for those after thee. Lo! most of mankind are heedless of Our portents.</blockquote>
+        <figcaption><a href="https://quran.com/10/90-92" target="_blank" rel="noopener">Yunus 10:90-92</a> · Pickthall translation</figcaption>
+      </figure>
+      <figure class="verse">
+        <p class="verse__ar" lang="ar" dir="rtl">وَضَرَبَ ٱللَّهُ مَثَلًۭا لِّلَّذِينَ ءَامَنُوا۟ ٱمْرَأَتَ فِرْعَوْنَ إِذْ قَالَتْ رَبِّ ٱبْنِ لِى عِندَكَ بَيْتًۭا فِى ٱلْجَنَّةِ وَنَجِّنِى مِن فِرْعَوْنَ وَعَمَلِهِۦ وَنَجِّنِى مِنَ ٱلْقَوْمِ ٱلظَّٰلِمِينَ <span class="ayah-no">(11)</span></p>
+        <blockquote class="verse__en">And Allah citeth an example for those who believe: the wife of Pharaoh when she said: My Lord! Build for me a home with thee in the Garden, and deliver me from Pharaoh and his work, and deliver me from evil-doing folk;</blockquote>
+        <figcaption><a href="https://quran.com/66/11" target="_blank" rel="noopener">At-Tahrim 66:11</a> · Pickthall translation</figcaption>
+      </figure>
+      <p class="dim" style="font-size:0.85rem">Arabic text: Uthmani script. English: Marmaduke Pickthall, <i>The Meaning of the Glorious Koran</i> (1930).</p>
+    </section>
+
+    <section id="hadith">
+      <h2>In the Hadith</h2>
+      <p>These are summarised in plain words; follow each link for the full wording and chain.</p>
+      <div class="card">
+        <h3>The day Musa was saved: 'Ashura <span class="tag tag--ok">Sahih</span></h3>
+        <p>When the Prophet ﷺ came to Madinah he found the Jews fasting on the day of 'Ashura. They said it was the day Allah saved Musa and drowned the people of Pharaoh, and that Musa fasted it in thanks. He said, "I am closer to Musa than they are," fasted the day and told the Muslims to fast it.</p>
+        <p class="src"><a href="https://sunnah.com/bukhari:3397" target="_blank" rel="noopener">Sahih al-Bukhari 3397</a> · <a href="https://sunnah.com/bukhari:2004" target="_blank" rel="noopener">2004</a> · <a href="https://sunnah.com/muslim:1130a" target="_blank" rel="noopener">Sahih Muslim 1130</a></p>
+      </div>
+      <div class="card">
+        <h3>Jibril and Pharaoh's last words <span class="tag tag--ok">Hasan</span></h3>
+        <p>When Pharaoh was drowning and said he believed, Jibril told the Prophet ﷺ that he had been taking mud from the sea and filling Pharaoh's mouth with it, for fear that mercy would reach him.</p>
+        <p class="src"><a href="https://sunnah.com/tirmidhi:3107" target="_blank" rel="noopener">Jami' at-Tirmidhi 3107</a> · <a href="https://sunnah.com/tirmidhi:3108" target="_blank" rel="noopener">3108</a></p>
+      </div>
+      <div class="card">
+        <h3>Asiyah, the wife of Pharaoh <span class="tag tag--ok">Sahih</span></h3>
+        <p>Many men reached perfection, but among women none did except Asiyah the wife of Pharaoh and Maryam the daughter of 'Imran.</p>
+        <p class="src"><a href="https://sunnah.com/bukhari:3411" target="_blank" rel="noopener">Sahih al-Bukhari 3411</a></p>
+      </div>
+      <div class="card">
+        <h3>What Musa looked like <span class="tag tag--ok">Sahih</span></h3>
+        <p>On the night of the Ascension the Prophet ﷺ saw Musa: a tall man, brown in complexion, with straight hair.</p>
+        <p class="src"><a href="https://sunnah.com/bukhari:3438" target="_blank" rel="noopener">Sahih al-Bukhari 3438</a> · <a href="https://sunnah.com/bukhari:3394" target="_blank" rel="noopener">3394</a></p>
+      </div>
+      <div class="card">
+        <h3>"He was harmed more than this, and was patient" <span class="tag tag--ok">Sahih</span></h3>
+        <p>When a man accused the Prophet ﷺ of dividing something unfairly, his face showed anger. Then he said, "May Allah have mercy on Musa. He was harmed with more than this and bore it patiently."</p>
+        <p class="src"><a href="https://sunnah.com/bukhari:3405" target="_blank" rel="noopener">Sahih al-Bukhari 3405</a></p>
+      </div>
+      <div class="card">
+        <h3>"Do not rank me above Musa" <span class="tag tag--ok">Sahih</span></h3>
+        <p>A Muslim and a Jew quarrelled over whose prophet was better. The Prophet ﷺ said not to rank him above Musa: when people are struck senseless on the Day of Resurrection he will be the first to wake, and will find Musa already holding the side of the Throne.</p>
+        <p class="src"><a href="https://sunnah.com/bukhari:3408" target="_blank" rel="noopener">Sahih al-Bukhari 3408</a></p>
+      </div>
+      <div class="card">
+        <h3>The death of Musa <span class="tag tag--ok">Sahih</span></h3>
+        <p>When the Angel of Death came, Musa was offered a year of life for every hair under his hand on an ox's back. He asked, "And then what?" "Then death." He said, "Then let it be now," and asked to die within a stone's throw of the Holy Land.</p>
+        <p class="src"><a href="https://sunnah.com/bukhari:3407" target="_blank" rel="noopener">Sahih al-Bukhari 3407</a></p>
+      </div>
+      <div class="card">
+        <h3>The hairdresser of Pharaoh's daughter <span class="tag tag--warn">Disputed</span></h3>
+        <p>On the Night Journey the Prophet ﷺ is reported to have smelled a sweet scent and been told it came from the woman who combed the hair of Pharaoh's daughter. She had said "Bismillah" in front of the princess, and was thrown with her children into boiling brass for refusing to give up her faith. The report is in the Musnad of Ahmad. Hadith scholars differ on its chain; some accept it and others grade it weak.</p>
+      </div>
+    </section>
+
+    <section id="bible">
+      <h2>In the Bible and Torah</h2>
+      <p>The story fills the first fourteen chapters of Exodus, the second book of the Torah. The outline matches the Quran closely. The differences are worth knowing.</p>
+      <div class="card">
+        <h3>The order to kill the sons <span class="tag tag--ok">Same in both</span></h3>
+        <p>A new king enslaves the Israelites and orders every newborn Hebrew boy thrown into the Nile. The Quran says the same in al-Qasas 28:4.</p>
+        <p class="src"><a href="https://www.biblegateway.com/passage/?search=Exodus+1%3A8-22&version=ESV" target="_blank" rel="noopener">Exodus 1:8–22</a></p>
+      </div>
+      <div class="card">
+        <h3>The basket on the river <span class="tag tag--warn">Differs in detail</span></h3>
+        <p>His mother hides him three months, then sets him among the reeds in a basket. Pharaoh's daughter finds him, and his sister arranges for his own mother to nurse him. The Quran has the same river, sister and return to the mother, but it is Pharaoh's wife who takes him in.</p>
+        <p class="src"><a href="https://www.biblegateway.com/passage/?search=Exodus+2%3A1-10&version=ESV" target="_blank" rel="noopener">Exodus 2:1–10</a></p>
+      </div>
+      <div class="card">
+        <h3>The killing and the flight to Midian <span class="tag tag--ok">Same in both</span></h3>
+        <p>Moses kills an Egyptian who was beating a Hebrew, is found out, and flees to Midian. He waters the flock of a priest's daughters at a well and marries one of them. The Quran tells this in al-Qasas 28:15–28.</p>
+        <p class="src"><a href="https://www.biblegateway.com/passage/?search=Exodus+2%3A11-22&version=ESV" target="_blank" rel="noopener">Exodus 2:11–22</a></p>
+      </div>
+      <div class="card">
+        <h3>The burning bush <span class="tag tag--ok">Same in both</span></h3>
+        <p>God speaks from a bush that burns without being consumed, and gives the signs of the staff that becomes a serpent and the hand that turns white. Exodus calls the hand "leprous"; the Quran says it came out white "without harm" (Ta-Ha 20:22).</p>
+        <p class="src"><a href="https://www.biblegateway.com/passage/?search=Exodus+3%3A1-4%3A17&version=ESV" target="_blank" rel="noopener">Exodus 3:1–4:17</a></p>
+      </div>
+      <div class="card">
+        <h3>The magicians <span class="tag tag--warn">Differs</span></h3>
+        <p>In Exodus the magicians copy the first signs, then admit "This is the finger of God," and drop out of the story. In the Quran they fall down in prostration, declare their faith and stand firm when Pharaoh threatens to crucify them (Ta-Ha 20:70–73).</p>
+        <p class="src"><a href="https://www.biblegateway.com/passage/?search=Exodus+7%3A8-13%3B+8%3A18-19&version=ESV" target="_blank" rel="noopener">Exodus 7:8–13 and 8:18–19</a></p>
+      </div>
+      <div class="card">
+        <h3>The plagues <span class="tag tag--warn">Differs in number</span></h3>
+        <p>Exodus lists ten plagues, ending with the death of the firstborn. The Quran speaks of nine signs and names the flood, locusts, lice, frogs and blood, along with years of drought, the staff and the hand.</p>
+        <p class="src"><a href="https://www.biblegateway.com/passage/?search=Exodus+7-12&version=ESV" target="_blank" rel="noopener">Exodus 7–12</a></p>
+      </div>
+      <div class="card">
+        <h3>The sea <span class="tag tag--warn">Differs in one detail</span></h3>
+        <p>The sea parts, Israel crosses on dry ground, and the water returns over Pharaoh's army. Exodus says not one of them remained. The Quran adds Pharaoh's last-moment declaration of faith and says his body was saved as a sign.</p>
+        <p class="src"><a href="https://www.biblegateway.com/passage/?search=Exodus+14&version=ESV" target="_blank" rel="noopener">Exodus 14</a></p>
+      </div>
+      <div class="card">
+        <h3>Haman <span class="tag tag--warn">Only in the Quran</span></h3>
+        <p>The Quran names Haman as Pharaoh's chief minister and builder (al-Qasas 28:6, 28:38). Exodus has no such figure. The Haman of the Bible is a Persian official in the Book of Esther, many centuries later. Critics have called this a confusion; Muslim writers reply that it is a different man, and some connect the name to an Egyptian title. The matter is not settled.</p>
+      </div>
+    </section>
+
+    <section id="history">
+      <h2>Historical and archaeological references</h2>
+      <p>This is the part of the story where the most is claimed and the least is settled.</p>
+      <div class="card">
+        <h3>Which Pharaoh? <span class="tag tag--warn">Not known</span></h3>
+        <p>Neither the Quran nor the Bible names him. The most common suggestion is Ramesses II (ruled about 1279–1213 BCE), or his son Merneptah. Others have proposed kings of the Eighteenth Dynasty two centuries earlier. None of these is established.</p>
+      </div>
+      <div class="card">
+        <h3>The Merneptah Stele <span class="tag tag--ok">Documented</span></h3>
+        <p>A victory inscription of Merneptah from about 1208 BCE, now in the Egyptian Museum in Cairo, lists "Israel" among peoples defeated in Canaan. It is the earliest known mention of Israel outside the Bible.</p>
+        <p class="src"><a href="https://en.wikipedia.org/wiki/Merneptah_Stele" target="_blank" rel="noopener">Wikipedia, Merneptah Stele</a></p>
+      </div>
+      <div class="card">
+        <h3>Semitic people in the Nile Delta <span class="tag tag--ok">Documented</span></h3>
+        <p>Excavations at Tell el-Dab'a, ancient Avaris, show large communities from Canaan and Syria living in the eastern Delta in the second millennium BCE. Egyptian records also mention foreign labourers making bricks.</p>
+        <p class="src"><a href="https://en.wikipedia.org/wiki/Avaris" target="_blank" rel="noopener">Wikipedia, Avaris</a></p>
+      </div>
+      <div class="card">
+        <h3>No Egyptian record of the Exodus <span class="tag tag--ok">Documented</span></h3>
+        <p>No Egyptian text or excavation found so far records Musa, the plagues, or the loss of a king and army in the sea. Most historians and archaeologists therefore say the events cannot be confirmed from outside scripture. Egyptian royal inscriptions did not record defeats.</p>
+        <p class="src"><a href="https://en.wikipedia.org/wiki/Sources_and_parallels_of_the_Exodus" target="_blank" rel="noopener">Wikipedia, Sources and parallels of the Exodus</a></p>
+      </div>
+      <div class="card">
+        <h3>The mummy and the "body saved as a sign" <span class="tag tag--warn">Disputed</span></h3>
+        <p>The mummies of Ramesses II and Merneptah were found in the nineteenth century and are kept in Cairo. The French doctor Maurice Bucaille argued in the 1970s that Merneptah's mummy fits a death by drowning and fulfils Yunus 10:92. Egyptologists do not accept this: every royal mummy was preserved with salt, and the examinations found no proof of drowning. The verse is true as it stands; tying it to one particular mummy is a modern claim.</p>
+      </div>
+      <div class="card">
+        <h3>The Ipuwer Papyrus <span class="tag tag--warn">Disputed</span></h3>
+        <p>An Egyptian poem that laments a land in chaos and a river turned to blood. It is sometimes presented as an Egyptian witness to the plagues. Scholars date its composition centuries before any proposed date for Musa and read it as literature about social collapse.</p>
+      </div>
+    </section>
+
+    <section id="more">
+      <h2>Read more</h2>
+      <ul class="plain">
+        <li>Ibn Kathir, <i>Stories of the Prophets</i>, the chapter on Musa.</li>
+        <li>Ibn Kathir, <i>Tafsir</i>, on Surah al-Qasas and Surah Ta-Ha.</li>
+        <li><a href="/lessons/nations-allah-destroyed.pdf">Nations Allah Destroyed</a> (PDF lesson on this site).</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 Asad Zaman · <a href="/lessons/">All lessons</a></footer>
+</body>
+</html>
