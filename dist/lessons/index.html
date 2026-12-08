@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Quran &amp; Islamic Lessons — Asad Zaman</title>
   <meta name="description" content="Short lessons from the Quran and Sunnah, free to read and download as PDF." />
+  <link rel="canonical" href="https://asadzman.ai/lessons/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Asad Zaman" />
+  <meta property="og:title" content="Quran &amp; Islamic Lessons" />
+  <meta property="og:description" content="Short lessons from the Quran and Sunnah, free to read and download as PDF." />
+  <meta property="og:url" content="https://asadzman.ai/lessons/" />
+  <meta property="og:image" content="https://asadzman.ai/assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#0a0a0a" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%230a0a0a'/><text x='50' y='68' font-family='Arial Black,sans-serif' font-size='46' font-weight='900' text-anchor='middle' fill='%2310b981'>AZ</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -46,6 +54,11 @@
       .nav, .footer { padding-left: 1.5rem; padding-right: 1.5rem; }
       .lesson { grid-template-columns: 1fr; }
     }
+    .share { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-top: 1.4rem; }
+    .share__label { font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cream-dim); margin-right: 0.3rem; }
+    .share__btn { display: inline-block; font: inherit; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; cursor: pointer; padding: 0.6rem 1rem; border-radius: 999px; border: 1px solid rgba(242,234,217,0.3); background: transparent; color: var(--cream); }
+    .share__btn:hover { background: var(--cream); color: var(--ink); }
+    .share__btn--wa { background: #25d366; border-color: #25d366; color: #0a0a0a; }
   </style>
 </head>
 <body>
@@ -58,6 +71,13 @@
     <p class="kicker">Lessons</p>
     <h1>Quran &amp; Islamic Lessons</h1>
     <p class="intro">Short lessons from the Quran and Sunnah, with verses, hadith and references. Free to read here or download as PDF.</p>
+      <div class="share">
+        <span class="share__label">Share</span>
+        <a class="share__btn share__btn--wa" href="https://wa.me/?text=Quran%20%26%20Islamic%20Lessons%20https%3A%2F%2Fasadzman.ai%2Flessons%2F" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="share__btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fasadzman.ai%2Flessons%2F" target="_blank" rel="noopener">Facebook</a>
+        <a class="share__btn" href="https://x.com/intent/post?text=Quran%20%26%20Islamic%20Lessons&amp;url=https%3A%2F%2Fasadzman.ai%2Flessons%2F" target="_blank" rel="noopener">X</a>
+        <button class="share__btn" type="button" onclick="navigator.clipboard.writeText('https://asadzman.ai/lessons/').then(()=>{this.textContent='Copied'})">Copy link</button>
+      </div>
 
     <ul class="list">
       <li class="lesson">
