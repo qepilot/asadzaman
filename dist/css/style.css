@@ -73,6 +73,18 @@ body {
   transition: background 0.3s, color 0.3s;
 }
 .nav__cta:hover { background: var(--cream); color: var(--ink); }
+.nav__links { display: flex; align-items: center; gap: 1.6rem; }
+.nav__link {
+  color: var(--cream);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+.nav__link:hover { opacity: 1; }
 
 /* ---------- HERO ---------- */
 .hero { height: 500vh; position: relative; }
@@ -453,6 +465,7 @@ body {
 
 @media (max-width: 640px) {
   .nav { padding: 1rem 1.4rem; }
+  .nav__links { gap: 1rem; }
   .stats { padding: 6rem 1.4rem 4rem; }
   .pillars__content, .work__content { padding: 0 1.4rem; }
   .pillar { max-width: 100%; }
