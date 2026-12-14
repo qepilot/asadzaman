@@ -59,6 +59,17 @@
     .share__btn { display: inline-block; font: inherit; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; cursor: pointer; padding: 0.6rem 1rem; border-radius: 999px; border: 1px solid rgba(242,234,217,0.3); background: transparent; color: var(--cream); }
     .share__btn:hover { background: var(--cream); color: var(--ink); }
     .share__btn--wa { background: #25d366; border-color: #25d366; color: #0a0a0a; }
+    .search { margin-top: 2.5rem; position: relative; }
+    .search__input { width: 100%; font: inherit; font-size: 1.05rem; color: var(--cream); background: var(--ink-2); border: 1px solid rgba(242,234,217,0.3); border-radius: 999px; padding: 0.95rem 3rem 0.95rem 1.4rem; -webkit-appearance: none; appearance: none; }
+    .search__input::placeholder { color: var(--cream-dim); }
+    .search__input:focus { outline: none; border-color: var(--emerald); }
+    .search__input::-webkit-search-cancel-button { display: none; }
+    .search__clear { position: absolute; right: 0.6rem; top: 50%; transform: translateY(-50%); width: 2.2rem; height: 2.2rem; border: 0; border-radius: 50%; background: transparent; color: var(--cream-dim); font-size: 1.3rem; cursor: pointer; }
+    .search__clear:hover { color: var(--cream); }
+    .search__status { margin-top: 0.8rem; font-size: 0.85rem; color: var(--cream-dim); min-height: 1.3em; }
+    .lesson__hit { margin-top: 0.5rem; font-size: 0.9rem; color: var(--cream-dim); border-left: 2px solid var(--emerald); padding-left: 0.7rem; }
+    .lesson__hit mark, .lesson mark { background: rgba(16,185,129,0.3); color: var(--cream); border-radius: 2px; }
+    .empty { padding: 2rem 0; color: var(--cream-dim); }
   </style>
 </head>
 <body>
@@ -78,6 +89,13 @@
         <a class="share__btn" href="https://x.com/intent/post?text=Quran%20%26%20Islamic%20Lessons&amp;url=https%3A%2F%2Fasadzman.ai%2Flessons%2F" target="_blank" rel="noopener">X</a>
         <button class="share__btn" type="button" onclick="navigator.clipboard.writeText('https://asadzman.ai/lessons/').then(()=>{this.textContent='Copied'})">Copy link</button>
       </div>
+
+    <div class="search" role="search">
+      <label for="lesson-search" class="visually-hidden" style="position:absolute;left:-9999px">Search lessons</label>
+      <input id="lesson-search" class="search__input" type="search" placeholder="Search lessons — e.g. Musa, Badr, taqlid, hadith" autocomplete="off" />
+      <button class="search__clear" type="button" aria-label="Clear search" hidden>×</button>
+    </div>
+    <p class="search__status" aria-live="polite"></p>
 
     <ul class="list">
       <li class="lesson">
@@ -248,7 +266,111 @@
         </div>
       </li>
     </ul>
+    <p class="empty" hidden>No lessons match that search. Try a shorter word or a different spelling.</p>
   </main>
+
+  <script>
+  (function () {
+    var input = document.getElementById('lesson-search');
+    var clear = document.querySelector('.search__clear');
+    var status = document.querySelector('.search__status');
+    var empty = document.querySelector('.empty');
+    var items = Array.prototype.slice.call(document.querySelectorAll('.lesson'));
+    // Normalise each character (lower case, no accents, apostrophes become spaces)
+    // and keep a map back to the original text so snippets line up.
+    function normMap(t) {
+      var out = '', map = [];
+      for (var i = 0; i < t.length; i++) {
+        var c = t[i].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+        if (/[\u2018\u2019\u02bf\u02be'`]/.test(c)) c = ' ';
+        for (var j = 0; j < c.length; j++) { out += c[j]; map.push(i); }
+      }
+      return { text: out, map: map };
+    }
+    function norm(t) { return normMap(t || '').text; }
+    function find(hay, w) {
+      // Match at the start of a word, so "ad" finds "'Ad" but not "Muhammad".
+      var re = new RegExp('(^|[^a-z0-9])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+      var m = re.exec(hay);
+      return m ? m.index + m[1].length : -1;
+    }
+    var lessons = items.map(function (li, i) {
+      var a = li.querySelector('.lesson__title');
+      var href = a.getAttribute('href');
+      return { i: i, li: li, card: norm(li.textContent), page: null, raw: '', html: /\/$/.test(href) ? href : null };
+    });
+    // Load the full text of the web lessons once, the first time someone searches.
+    var loading = null;
+    function loadPages() {
+      if (loading) return loading;
+      loading = Promise.all(lessons.filter(function (l) { return l.html; }).map(function (l) {
+        return fetch(l.html).then(function (r) { return r.ok ? r.text() : ''; }).then(function (txt) {
+          var doc = new DOMParser().parseFromString(txt, 'text/html');
+          doc.querySelectorAll('script,style,nav,footer,.share').forEach(function (n) { n.remove(); });
+          var main = doc.querySelector('main') || doc.body;
+          l.raw = main ? main.textContent.replace(/\s+/g, ' ').trim() : '';
+          var nm = normMap(l.raw);
+          l.page = nm.text; l.map = nm.map;
+        }).catch(function () {});
+      }));
+      return loading;
+    }
+    function snippet(l, word) {
+      var i = find(l.page, word);
+      if (i < 0) return '';
+      var a = l.map[i], b = l.map[Math.min(i + word.length, l.map.length) - 1] + 1;
+      var start = Math.max(0, a - 60), end = Math.min(l.raw.length, b + 80);
+      return (start > 0 ? '…' : '') + esc(l.raw.slice(start, a)) + '<mark>' + esc(l.raw.slice(a, b)) + '</mark>' +
+        esc(l.raw.slice(b, end)) + (end < l.raw.length ? '…' : '');
+    }
+    function esc(t) { return t.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+    function run() {
+      var q = input.value.trim();
+      var words = norm(q).split(/\s+/).filter(Boolean);
+      clear.hidden = !q;
+      var shown = 0;
+      lessons.forEach(function (l) {
+        var old = l.li.querySelector('.lesson__hit');
+        if (old) old.remove();
+        if (!words.length) { l.li.hidden = false; l.rank = 0; shown++; return; }
+        var hay = l.card + ' ' + (l.page || '');
+        var ok = words.every(function (w) { return find(hay, w) >= 0; });
+        l.rank = words.every(function (w) { return find(l.card, w) >= 0; }) ? 0 : 1;
+        l.li.hidden = !ok;
+        if (!ok) return;
+        shown++;
+        // If a word is only in the lesson body, show where it was found.
+        var bodyWord = words.filter(function (w) { return find(l.card, w) < 0; })[0];
+        if (bodyWord && l.page) {
+          var s = snippet(l, bodyWord);
+          if (s) {
+            var p = document.createElement('p');
+            p.className = 'lesson__hit';
+            p.innerHTML = 'Found in lesson: ' + s;
+            l.li.querySelector('div').appendChild(p);
+          }
+        }
+      });
+      // Lessons that match in the title or summary come first, then those that match in the text.
+      var list = document.querySelector('.list');
+      lessons.slice().sort(function (x, y) { return x.rank - y.rank || x.i - y.i; })
+        .forEach(function (l) { list.appendChild(l.li); });
+      empty.hidden = !(words.length && shown === 0);
+      status.textContent = words.length ? (shown + ' of ' + lessons.length + ' lessons') : '';
+      var url = new URL(location.href);
+      if (q) url.searchParams.set('q', q); else url.searchParams.delete('q');
+      history.replaceState(null, '', url);
+    }
+    input.addEventListener('input', function () { run(); loadPages().then(run); });
+    input.addEventListener('focus', loadPages, { once: true });
+    clear.addEventListener('click', function () { input.value = ''; run(); input.focus(); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === '/' && document.activeElement !== input) { e.preventDefault(); input.focus(); }
+    });
+    var q0 = new URL(location.href).searchParams.get('q');
+    if (q0) { input.value = q0; run(); loadPages().then(run); }
+  })();
+  </script>
 
   <footer class="footer">© 2026 Asad Zaman</footer>
 </body>
